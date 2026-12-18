@@ -33,7 +33,7 @@ target_compile_definitions(tessera-indicator-rp2040 PRIVATE
 )
 pico_set_program_name(tessera-indicator-rp2040 "tessera-indicator-rp2040")
 pico_set_program_version(tessera-indicator-rp2040 "${CHIP_VERSION}")
-pico_set_program_url(tessera-indicator-rp2040 "https://github.com/MaxGramser/homeassistant_espscreen")
+pico_set_program_url(tessera-indicator-rp2040 "https://github.com/phibroptic/homeassistant_espscreen")
 target_link_libraries(tessera-indicator-rp2040 pico_stdlib pico_rand hardware_pwm hardware_dma hardware_uart hardware_irq hardware_watchdog)
 pico_enable_stdio_usb(tessera-indicator-rp2040 1)
 pico_enable_stdio_uart(tessera-indicator-rp2040 0)
