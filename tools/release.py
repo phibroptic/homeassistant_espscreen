@@ -62,9 +62,9 @@ CHANGELOG = 'screen_manager/CHANGELOG.md'
 CONFIG = 'screen_manager/config.yaml'
 CORE_PY = 'screen_manager/app/core.py'
 WORK = 'dev'
-RELEASES = 'main'
+RELEASES = 'add-hosyond35'
 CANDIDATE = 'release-candidate'
-REPOSITORY = 'MaxGramser/homeassistant_espscreen'
+REPOSITORY = 'phibroptic/homeassistant_espscreen'
 # ESP-IDF's frozen Python lists (screen_manager/idf/), an asset of every release: a screen's first build downloads its
 # list from there (idf_constraints in screen_manager/app/firmware.py, GitHub #543).
 def IDF_LISTS():
