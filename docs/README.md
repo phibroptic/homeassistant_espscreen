@@ -65,6 +65,7 @@
 - [WAVESHARE7.md](WAVESHARE7.md): the Waveshare ESP32-S3-Touch-LCD-7, and the backlight mod that makes it dim.
 - [WAVESHARE7B.md](WAVESHARE7B.md): the Waveshare ESP32-S3-Touch-LCD-7B.
 - [HOSYOND40.md](HOSYOND40.md): the Hosyond 4-inch ESP32-32E.
+- [HOSYOND35.md](HOSYOND35.md): the Hosyond 3.5-inch ESP32-S3 (ES3C35P).
 - [FREENOVEFNK0104S.md](FREENOVEFNK0104S.md): the Freenove FNK0104S, 4 inch.
 - [SENSECAP_INDICATOR.md](SENSECAP_INDICATOR.md): the Seeed SenseCAP Indicator D1 series with the GX panel, 4 inch.
 - [RETERMINALD1001.md](RETERMINALD1001.md): the Seeed reTerminal D1001, 8 inch, 800 × 1280, on a battery.
