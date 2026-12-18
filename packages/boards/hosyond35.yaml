@@ -29,7 +29,7 @@ substitutions:
   PANEL_H: "480"
   DISPLAY_DPI: "164.825"
   # The LVGL angle that lays this panel out lying down (480 x 320). Standing up is a quarter further.
-  ROTATION_LANDSCAPE: "90"
+  ROTATION_LANDSCAPE: "0"
   # The tile grid: columns and rows of cells lying down, and standing up.
   GRID_COLS: "2"
   GRID_ROWS: "2"
